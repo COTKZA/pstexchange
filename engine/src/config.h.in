@@ -1,0 +1,22 @@
+#ifndef PSTSTREAM_LIBPST_CONFIG_H
+#define PSTSTREAM_LIBPST_CONFIG_H
+
+#define VERSION "0.6.76"
+#define HAVE_STRING_H 1
+#define HAVE_CTYPE_H 1
+#define HAVE_LIMITS_H 1
+#define HAVE_WCHAR_H 1
+#define HAVE_SIGNAL_H 1
+#define HAVE_ERRNO_H 1
+#define HAVE_ICONV 1
+#define HAVE_SYS_STAT_H 1
+#define HAVE_SYS_TYPES_H 1
+
+#ifndef _WIN32
+#define HAVE_UNISTD_H 1
+#define HAVE_DIRENT_H 1
+#endif
+
+#define ICONV_CONST @PST_ICONV_CONST@
+
+#endif /* PSTSTREAM_LIBPST_CONFIG_H */

@@ -1,0 +1,14 @@
+.git
+**/__pycache__
+*.pyc
+venv
+.venv
+build
+dist
+bin
+input
+output
+*.pst
+*.zip
+*.zip.partial
+engine/third_party/**/.git
