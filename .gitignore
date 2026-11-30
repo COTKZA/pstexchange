@@ -1,0 +1,40 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+env/
+
+# --- PyInstaller Build Outputs ---
+ิbin/
+build/
+dist/
+
+# --- C / C++ / CMake Engine Build ---
+engine/build/
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+
+# --- ข้อมูลอีเมลและไฟล์ Output (ป้องกันเผลอ commit ข้อมูลส่วนตัว/ไฟล์ใหญ่) ---
+*.pst
+*.ost
+*.eml
+*.zip
+*.zip.partial
+input/
+output/
+*_zip/
+
+# --- OS & IDE ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
